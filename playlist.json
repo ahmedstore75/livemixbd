@@ -7,30 +7,30 @@
   "response": [
     {
       "id": 1,
-      "name": "Al Wasl FC (UAE) vs Al Ittihad Club (KSA) - MATCHDAY 6 - AFC Champions League Elite 2026/27",
-      "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17961983861020x576.jpg",
+      "name": "Al Hilal SFC (KSA) vs Al Ain FC (UAE) - MATCHDAY 6 - AFC Champions League Elite 2026/27",
+      "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17962013111020x576.jpg",
       "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8",
       "cookie": ""
     },
     {
       "id": 2,
-      "name": "Al Qadsiah Club (KSA) vs Al Shamal SC (QAT) - MATCHDAY 6 - AFC Champions League Elite 2026/27",
-      "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17961979631020x576.jpg",
-      "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8",
-      "cookie": ""
-    },
-    {
-      "id": 3,
       "name": "Al Sadd SC (QAT) vs Air Force SC (IRQ) - MATCHDAY 6 - AFC Champions League Elite 2026/27",
       "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17962009911020x576.jpg",
       "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154e351d61ea557841e1612cf79/01a154e3809215fc60e91e1786b098/main.m3u8",
       "cookie": ""
     },
     {
-      "id": 4,
+      "id": 3,
       "name": "Esteghlal FC (IRN) vs PFC Neftchi (UZB) - MATCHDAY 6 - AFC Champions League Elite 2026/27",
       "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17961987681020x576.jpg",
       "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8",
+      "cookie": ""
+    },
+    {
+      "id": 4,
+      "name": "FA Cup Round 3 Draw Show - 2nd Round - FA Cup 2026/27",
+      "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963908351020x576.jpg",
+      "stream_url": "https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8",
       "cookie": ""
     },
     {
