@@ -23,7 +23,7 @@ const priorityMap = {
   "Sports": [
     "t sports", "star sports 1", "star sports 2", "star sports hindi", 
     "sony sports 1", "sony sports 2", "sony sports 5", "ten sports", 
-    "willow tv", "bein sports", "ptv sports", "eurosport"
+    "willow tv 1", "bein sports", "ptv sports", "eurosport", "A Sports"
   ]
 };
 
