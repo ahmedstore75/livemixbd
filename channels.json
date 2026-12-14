@@ -275,14 +275,14 @@
   {
     "name": "T Sports HD",
     "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-13/images_8b38d691dfaf072e6c964dea814a44ba_playmist_t_sports_hd400x400.jpg",
-    "url": "https://tvsen5.aynaott.com/Tndtrtnudrnurtmu/index.m3u8",
+    "url": "https://tvsen5.aynaott.com/Tndtrtnudrnur/index.m3u8",
     "category": "Sports",
     "priority": 0
   },
   {
     "name": "Willow TV",
     "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_1bb4b50bd8e39a63808ed6fa38beb0df_playmist_willow_hd_tv_400x400.jpg",
-    "url": "https://tvsen7.aynaott.com/rEBp38Ax/index.m3u8",
+    "url": "https://tvsen7.aynaott.com/sdnrbyyyysdf/index.m3u8",
     "category": "Sports",
     "priority": 8
   },
@@ -429,7 +429,7 @@
   {
     "name": "Willow Sports 2",
     "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-10-13/images_b682a582e7041a8083aa53cefbe9546e_playmist_willow_sports_2.jpg",
-    "url": "https://tvsen7.aynaott.com/Sports1/index.m3u8",
+    "url": "https://tvsen7.aynaott.com/sdruntsdryn/index.m3u8",
     "category": "Sports",
     "priority": 999
   },
@@ -718,13 +718,6 @@
     "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_d5f21c410f16519379a4ca7f1c4a14f5_playmist_zoom_tv400x400.jpg",
     "url": "https://live.zoomnews.info/live/Zoom_playlist.m3u8",
     "category": "Music",
-    "priority": 999
-  },
-  {
-    "name": "MADANI TV",
-    "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_b8b896039b6eb685a11aab0b7b4a33d3_playmist_madani_tv_400x400.jpg",
-    "url": "https://tvsen3.aynaott.com/z24qLsqV/index.m3u8",
-    "category": "Islamic",
     "priority": 999
   },
   {
