@@ -240,7 +240,7 @@
   {
     "name": "USA TV",
     "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_5a24c9ea31ddb4a1dd46cc0f11b79c8e_playmist_usa_tv_400x400.jpg",
-    "url": "https://tvsen3.aynaott.com/dbbcY6NG/index.m3u8",
+    "url": "https://tvsen7.aynaott.com/USA/index.m3u8",
     "category": "Bangla",
     "priority": 33
   },
@@ -555,7 +555,7 @@
   {
     "name": "BBC News",
     "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_bea6d56aa19a59e2bc272736880a97f3_playmist_bbc_news_400x400.jpg",
-    "url": "https://tvsen1.aynaott.com/shn6jGTk/index.m3u8",
+    "url": "https://tvsen7.aynaott.com/BBCNews/index.m3u8",
     "category": "News",
     "priority": 999
   },
@@ -660,7 +660,7 @@
   {
     "name": "HBO 2",
     "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_2e95a01c1a6b96b71670420cfd9d8cbc_playmist_hbo_2400x400.jpg",
-    "url": "https://tvsen3.aynaott.com/u3NjUrny/index.m3u8",
+    "url": "https://tvsen7.aynaott.com/hbo2/index.m3u8",
     "category": "Movies",
     "priority": 999
   },
@@ -786,7 +786,7 @@
   {
     "name": "CBS TV",
     "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_5cd9688088c2f3b2201b17378bc5081c_playmist_cbs_tv_400x400.jpg",
-    "url": "https://tvsen3.aynaott.com/34fJSjZP/index.m3u8",
+    "url": "https://tvsen7.aynaott.com/cbs/index.m3u8",
     "category": "Entertainment",
     "priority": 999
   },
